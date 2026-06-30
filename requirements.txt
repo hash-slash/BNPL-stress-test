@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.2
+streamlit>=1.36
+openpyxl>=3.1
+xlsxwriter>=3.2
+matplotlib>=3.8
+seaborn>=0.13
